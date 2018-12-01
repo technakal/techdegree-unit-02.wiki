@@ -10,6 +10,6 @@
 
 This project will enhance the student roster to provide additional convenience functionality for users with JavaScript enabled. For these users, the website will display a small subset of students at one time and allow the user to "page" through the students in groups of ten. Additionally, the site will allow users to search for students by first name, last name, or an incomplete portion of either.
 
-### constraints
+### Constraints
 
 The website must function with JavaScript disabled. Users who have disabled JavaScript must be able to access the student roster, minus the functionality described in the preceding section.
