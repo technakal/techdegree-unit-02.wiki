@@ -22,7 +22,7 @@
 | Total_Student_Count | The total number of students in the Student_Database. |
 | User_Interface | The visualization and interactivity layer of the Student_System. |
 | Search | The system function that filters Student_Records to find those that match the Search_Criteria. Returns those Student_Records that provide a full or partial match on the Search_Criteria. |
-| Search_Criteria | User entered parameters that the Search uses to find Student_Records. The Search function uses the following parameters: first name, last name, combination of first and last name. |
+| Search_Criteria | User entered parameters that the Search uses to find Student_Records. The Search function uses the following parameters: first name, last name, combination of first and last name, or email. |
 
 ### Priority 1
 1. When the user has JavaScript disabled, the Student_System shall display all Student_Records.
