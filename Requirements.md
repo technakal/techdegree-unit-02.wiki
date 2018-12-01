@@ -19,6 +19,7 @@
 | Search | The system function that filters Student_Records to find those that match the Search_Criteria. Returns those Student_Records that provide a full or partial match on the Search_Criteria. |
 | Search_Criteria | User entered parameters that the Search uses to find Student_Records. The Search function uses the following parameters: first name, last name, combination of first and last name, or email. |
 | Search_Input | The data collection element that allows users to input the Search_Criteria and trigger the Search. |
+| Search_Results | The Student_Records, organized into Pages, that result from the Search. |
 | Student_Record | The data element representing a single student. |
 | Student_System | The website containing the records for all students in the Student_Database.  |
 | Student_Database | The complete collection of students. |
@@ -39,10 +40,11 @@
 9. The Search shall {return the Student_Records matching the full Search_Criteria} AND {return the Student_Records matching partial Search_Criteria}.
 10. When the user enters a character in the Search_Input, the Student_System shall trigger the Search.
 11. When the Search returns more than ten Student_Records, the Student_System shall display no more than ten Student_Records on the Page.
-12. When the Search returns no Student_Records, the Student_System shall display the No_Records_Message in the User_Interface.
+12. When the Search returns more than ten Student_Records, the Student_System shall display the Page_Button for each Page in the Search_Results.
+13. When the Search returns no Student_Records, the Student_System shall display the No_Records_Message in the User_Interface.
 
 ### Priority 3
-8. The Student_System shall display the Total_Student_Count in the User_Interface.
+14. The Student_System shall display the Total_Student_Count in the User_Interface.
 
 ## Constraints
 1. The Student_System uses plain JavaScript.
