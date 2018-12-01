@@ -13,6 +13,7 @@
 
 | Name | Description |
 | ---- | ----------- |
+| No_Records_Message | A Student_System message used when no Student_Records are available for display. "Sorry! No students found!" |
 | Page | A system element containing no more than ten Student_Records. These pages are used to filter the data to manageable chunks for the user. |
 | Page_Button | A button in the User_Interface representing the Page. |
 | Student_Record | The data element representing a single student. |
@@ -30,12 +31,17 @@
 4. The Student_System shall display the Page_Button for each Page in the Student_System.
 5. The Student_System shall allow the user to select any Page in the Student_System.
 6. When the user clicks the Page_Button, the Student_System shall display the Page in the User_Interface.
+7. When no Student_Records are available, the Student_System shall display the No_Records_Message.
 
 ### Priority 2
-4. The Student_System shall display the Total_Student_Count in the User_Interface.
-5. The Student_System shall allow the user to find the Student_Record by the Search_Criteria.
-6. The Search shall {return the Student_Records matching the full Search_Criteria} AND {return the Student_Records matching partial Search_Criteria}.
-7. When the Search returns more than ten Student_Records, the Student_System shall display no more than ten Student_Records on the Page.
-8. When the user searches for the Student_Record, the Student_System shall return any Student_Records matching the Search_Criteria.
+8. The Student_System shall display the Total_Student_Count in the User_Interface.
+9. The Student_System shall allow the user to find the Student_Record by the Search_Criteria.
+10. The Search shall {return the Student_Records matching the full Search_Criteria} AND {return the Student_Records matching partial Search_Criteria}.
+11. When the Search returns more than ten Student_Records, the Student_System shall display no more than ten Student_Records on the Page.
+12. When the Search returns no Student_Records, the Student_System shall display the No_Records_Message in the User_Interface.
 
 ## Constraints
+1. The Student_System uses plain JavaScript.
+2. When the user doesn't have JavaScript available, the Student_System renders without problem.
+3. When the user doesn't have JavaScript available, the Student_System doesn't render any features that depend on JavaScript.
+4. The Student_System uses no inline JavaScript.
