@@ -30,12 +30,12 @@
 Primary Font: Helvetica, sans-serif
 
 ## Colors
-Main Color: #ffffff
-Background Color: #e1f1f6
-Accent Color: #4ba6c3
-Dark Color: #222222
-Medium Color: #555555
-Light Color: #888888
+Main Color: #ffffff  
+Background Color: #e1f1f6  
+Accent Color: #4ba6c3  
+Dark Color: #222222  
+Medium Color: #555555  
+Light Color: #888888  
 
 ## Mockups
 ### Desktop
