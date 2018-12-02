@@ -83,5 +83,6 @@ Light Color: #888888
 
 ## Mockups
 ### Desktop
-
+![techdegree unit 02 desktop mockup](https://docs.google.com/drawings/d/e/2PACX-1vTTsDrpjcuUBea5Ix4GB-z3Yv7OYg3WlZPwCaZB8y1YR-r81Nx-dLhutzoly1AO8t1VL38qh0Dggz58/pub?w=684&h=541)
 ### Mobile
+https://docs.google.com/drawings/d/e/2PACX-1vS7tEmKGNcd5oZ8U6OHwJVVXlvLIevn4erJ0iGTeZ9s4YfjD-zg2JCwgw8v2RxWeujYuEjC2er5yHgP/pub?w=684&h=541
