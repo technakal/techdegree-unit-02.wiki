@@ -25,6 +25,48 @@
   * Show the No_Records_Found message.
 
 ### Method Plan
+loadSearchBar()
+  // appends search bar to the DOM and adds event listener.
+
+getAllStudents()
+  // gets a list of all students in the DOM
+
+displayPageCount(students)
+  // count = students.length / 10
+  // creates a button for each digit in count
+  // set page 1 to active
+  // set all other pages to inactive
+  // appends buttons to DOM
+
+filterStudentsBySearch(regex)
+  // filters the student results by regex
+  // displayPageCount(result)
+  // set page 1 to active
+  // set all other pages to inactive
+  // if result.length > 0
+    // displayStudentResults(result)
+  // else
+    // displayNoResults()
+
+filterStudentsByPage(page)
+  // min = (page - 1) * 10
+  // max = min + 10
+  // filters the student results according to page number. for(let i = min; i > max; i++)
+  // if result.length > 0
+    // displayStudentResults(result)
+  // else
+    // displayNoResults()
+
+displayStudentResults(students)
+  // sets all elements in the students parameter to `display: block`
+  // sets all others to `display: none`
+
+setActivePage(page)
+  // sets the page button to `active`
+  // filterStudentsByPage(page)
+
+displayNoResults()
+  // displays the No_Records_Found message
 
 ## Fonts
 Primary Font: Helvetica, sans-serif
