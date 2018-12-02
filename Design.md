@@ -25,6 +25,7 @@
   * Show the No_Records_Found message.
 
 ### Method Plan
+```js
 loadSearchBar()
   // appends search bar to the DOM and adds event listener.
 
@@ -67,6 +68,7 @@ setActivePage(page)
 
 displayNoResults()
   // displays the No_Records_Found message
+```
 
 ## Fonts
 Primary Font: Helvetica, sans-serif
